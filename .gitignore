@@ -1,0 +1,7 @@
+mock/third_party/
+mock/build/
+mock/render
+mock/out/
+mock/test_swisstime
+mock/*.dSYM/
+.DS_Store
