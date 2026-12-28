@@ -14,7 +14,9 @@ Hardware und Software unterliegen einer Open-Source-Lizenz, welche das Projekt i
 
 Für die Darstellung des Zifferblatts habe ich einen kleinen Algorithmus für die textuelle Repräsentation der Zeit in Züridüütsch implementiert (das Codebeispiel weiter unten).
 
-Wer Lust hat, kann die Software gerne selbst verändern (lassen), es ist alles Open Source und unter [github.com/avckovski/sgy](https://github.com/avckovski/sgy) verfügbar.
+Den Ständer habe ich mit Autodesk Fusion entworfen und dann in Zürich durch Teil3 drucken lassen (wobei auch hier "drucken" eigentlich ein komisches Wort, "schichten" wäre wohl besser; Drucker drucken schon lange nicht mehr ausser vielleicht die Matrix-Drucker beim Boarding am Flughafen).
+
+Wer Lust hat, kann die Software gerne selbst verändern (lassen), es ist alles Open Source und unter [github.com/avckovski/sgy](https://github.com/avckovski/sgy) verfügbar, ebenso ist dort das 3D-Modell des Ständers.
 
 Also eine SGE-Uhr, mit in den USA entworfener Hardware, (vermutlich) in China zusammengebaut, mit Software aus der Schweiz und einem 3D-gedruckten Ständer, ebenfalls entwickelt und gebaut in der Schweiz, und das alles sehr energieeffizient und Open Source. Ihr seht, da steckt viel Botschaft drin! Die Schweiz war immer ein "Maker"-Land, und ich bin stolz darauf, dass ich die Schweizer Wirtschaft ein ganz kleines bisschen mit der SGE mitunterstützen durfte.
 
